@@ -8,7 +8,7 @@ const Salm = () => {
           📍 العنوان
         </h3>
         <p className="text-gray-600 text-2xl">
-          ‌سيدي سالم - موقف كفر الشيخ الجديد بجوار مسجد عباس عبيدي
+          ☎️ كوبري 10 طريق بلطيم الحامول (امام مطحن وبسكول الراشد)
         </p>
 
         <h3 className="flex text-2xl md:text-3xl font-bold gap-1 items-center">
@@ -19,12 +19,12 @@ const Salm = () => {
           📞 للتواصل
         </h3>
         <p className="flex text-2xl md:text-3xl font-bold gap-3 items-center">
-          01003204998
+          01016223981
         </p>
 
         <a
           className="flex text-2xl mb-3 md:mb-0 md:text-3xl bg-green-300 p-3 rounded-2xl w-fit font-bold gap-1 items-center transition text-green-700 hover:text-green-800 hover:scale-105"
-          href="https://wa.me/201003204998?text=Hello"
+          href="https://wa.me/201016223981?text=Hello"
           target="_blank"
           rel="noopener noreferrer"
         >
