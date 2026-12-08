@@ -1,7 +1,8 @@
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Pagination, Scrollbar, A11y, Autoplay } from "swiper/modules";
-import logo from "../../assets/hero11.jpg";
-import hero from "../../assets/hero22.jpg";
+import logo from "../../assets/file_00000000fbc4824681a1647d9762dab5.png";
+// import hero from "../../assets/hero22.jpg";
+import hero1 from "../../assets/كب بسبوسة بالنوتيلا والجوز.png";
 import "swiper/css";
 const Hero = () => {
   return (
@@ -21,8 +22,11 @@ const Hero = () => {
         <SwiperSlide className="flex justify-center h-fit">
           <img className="w-full h-full object-contain" src={logo} alt="" />
         </SwiperSlide>
-        <SwiperSlide className="flex justify-center h-fit">
+        {/* <SwiperSlide className="flex justify-center h-fit">
           <img className="w-full h-full object-contain" src={hero} alt="" />
+        </SwiperSlide> */}
+        <SwiperSlide className="flex justify-center h-fit">
+          <img className="w-full h-full object-contain" src={hero1} alt="" />
         </SwiperSlide>
       </Swiper>
     </div>
