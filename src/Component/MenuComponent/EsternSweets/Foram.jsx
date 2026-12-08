@@ -17,7 +17,6 @@ const Foram = ({ id }) => {
     { id: 7, name: " فورمه كنافه مخصوص صغيره", price: 150, img: null },
     { id: 8, name: " فورمه مدلعة ", price: 200, img: null },
     { id: 9, name: "فورمه بسبوسه شاميه ساده صغيره", price: 125, img: null },
-    { id: 10, name: "طبق قشطوطة", price: 50, img: null },
   ];
   const [selectedItem, setSelectedItem] = useState(null);
   const [open, setOpen] = useState(false);

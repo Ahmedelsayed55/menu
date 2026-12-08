@@ -123,6 +123,7 @@ const Gato = ({ id }) => {
     { id: 18, name: "ترايفول", price: 12, img: traiovl },
     { id: 20, name: "ميني لوكس ", price: 12, img: null },
     { id: 21, name: "بسبوسه كب ", price: 50, img: kapbasbosa },
+    { id: 22, name: "طبق قشطوطة", price: 50, img: null },
   ];
   const [selectedItem, setSelectedItem] = useState(null);
   const [open, setOpen] = useState(false);
