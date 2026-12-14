@@ -4,7 +4,6 @@ import { Autoplay, Pagination } from "swiper/modules";
 
 import "swiper/css";
 import "swiper/css/pagination";
-import konafa3othmanly from "../../../assets/konafa/konafa3othmanly.jpg";
 import konafaKrema from "../../../assets/konafa/konafaKrema.jpg";
 import konafaN from "../../../assets/konafa/konafaN.jpg";
 import medl3a1 from "../../../assets/konafa/medl3a1-removebg-preview.jpg";
@@ -22,7 +21,6 @@ import { favorites } from "../../../store/Favorites";
 const Konafa = ({ id }) => {
   const { addToFavorite } = favorites();
   const prduct = [
-    { id: 1, name: " كنافة عثمانلي", price: 150, img: konafa3othmanly },
     { id: 2, name: "كنافة كريمة", price: 150, img: konafaKrema },
     { id: 3, name: " كنافة نوتيلا", price: 200, img: konafaN },
     {
