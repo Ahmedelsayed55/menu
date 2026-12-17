@@ -43,6 +43,7 @@ import superLoux7 from "../../../assets/assetsGato/superLoux7.jpg";
 import superLoux8 from "../../../assets/assetsGato/superLoux8.jpg";
 import superLoux9 from "../../../assets/assetsGato/superLoux9.jpg";
 import superLoux10 from "../../../assets/assetsGato/superLoux10.jpg";
+import klaud from "../../../assets/assetsGato/klaud.jpg";
 import kapbasbosa from "../../../assets/assetsGato/لقطة الشاشة 2026-12-08 104425.png";
 // import begRoul from "../../../assets/assetsGato/begRoul.jpg";
 import { Link } from "react-router-dom";
@@ -57,6 +58,14 @@ const Gato = ({ id }) => {
       price: 20,
       img: Cake,
       images: [Cake],
+    },
+    { id: 21, name: "بسبوسه كب ", price: 50, img: kapbasbosa },
+    {
+      id: 41,
+      name: "كلاود كيك",
+      price: 50,
+      img: klaud,
+      images: [klaud],
     },
     {
       id: 2,
@@ -122,7 +131,6 @@ const Gato = ({ id }) => {
     },
     { id: 18, name: "ترايفول", price: 12, img: traiovl },
     { id: 20, name: "ميني لوكس ", price: 12, img: null },
-    { id: 21, name: "بسبوسه كب ", price: 50, img: kapbasbosa },
     { id: 22, name: "طبق قشطوطة", price: 50, img: null },
   ];
   const [selectedItem, setSelectedItem] = useState(null);
